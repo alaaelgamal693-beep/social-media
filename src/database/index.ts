@@ -1,0 +1,1 @@
+export {userModel ,type HUser} from "./model/user.model"
